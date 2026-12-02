@@ -7,7 +7,7 @@ logic, ranges, and lists.
 composer require hosmelq/search-syntax-parser
 ```
 
-Read the [full documentation](https://hosmelq.com/docs/search-syntax-parser).
+Read the [full documentation](https://hosmelq.com/docs/search-syntax-parser/v3/introduction/).
 
 ## Development
 
